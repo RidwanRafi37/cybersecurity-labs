@@ -1,4 +1,4 @@
-# TryHackMe — Vulnversity
+# TryHackMe — Vulnverity
 
 Beginner Linux boot2root write-up for the **Vulnversity** room. This folder is organized like a room in a cybersecurity-labs portfolio: numbered phases, screenshots, helper scripts, and a flags index.
 
